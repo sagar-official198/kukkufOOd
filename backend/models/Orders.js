@@ -1,0 +1,14 @@
+onst mongoose= require('mongoose')
+
+
+const UserSchema=new mongoose.Schema ({
+    email:{
+        type:String,
+        required:True,
+        unique:True
+    }
+    order_data:{
+        type:Array,
+        required:True
+    }
+})

@@ -1,0 +1,67 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+h3 {
+  color: #2e7d32;
+}
+
+input[type="search"]:focus {
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+}
+
+
+
+
+
+#foods
+{
+    border-radius: 1cm;
+    color: #dfe224;
+}
+/* cards page */
+#card1{
+    border:solid;
+    border-width:1px;
+    border-color: rgb(105, 101, 101);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+#quantity
+{
+
+    border-radius:2cm;
+    height: 45px;
+    width: 60px;
+    padding-left: -20px;
+
+}
+#select1
+{
+    background-color: #6ac7b7;
+    border-radius: 10px;
+    
+}
+#select2
+{
+     background-color: #6ac7b7;
+    border-radius: 1cm;
+     margin-left: 10px;
+}
+/* carousel page  */
+#searchbutton:hover{
+    background-color: #dfe224;
+
+} 
+/* signup page  */
+#marginsignup{
+    margin-top: 5%;
+    padding: 5%;
+    width: 40%;
+    border: solid;
+    border-radius: 1cm;
+}
+#butt
+{
+    padding-top: 5%;
+}
